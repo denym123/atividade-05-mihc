@@ -1,7 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Imagem provisória">
-  <rect width="900" height="520" fill="#FFFFFF"/>
-  <rect x="8" y="8" width="884" height="504" fill="none" stroke="#9C4310" stroke-width="4" stroke-dasharray="14 10"/>
-  <text x="450" y="235" font-family="monospace" font-size="86" fill="#9C4310" text-anchor="middle">(◉)</text>
-  <text x="450" y="305" font-family="sans-serif" font-size="34" fill="#131A24" text-anchor="middle">Interface de Toque</text>
-  <text x="450" y="352" font-family="sans-serif" font-size="24" fill="#3F4A59" text-anchor="middle">Substitua este arquivo pela imagem real</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Ilustração de uma mão tocando a tela de um celular, com ondas de toque ao redor do dedo.">
+<rect width="900" height="520" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="520" fill="none" stroke="#C3CDDB" stroke-width="2"/>
+
+<rect x="300" y="40" width="300" height="380" rx="26" fill="#131A24"/>
+<rect x="314" y="66" width="272" height="326" rx="8" fill="#FFFFFF"/>
+<rect x="424" y="50" width="52" height="8" rx="4" fill="#5A6779"/>
+<!-- conteudo do app -->
+<rect x="332" y="84" width="236" height="60" rx="6" fill="#E8EDF4"/>
+<g fill="#C3CDDB">
+  <rect x="346" y="102" width="120" height="10" rx="5"/>
+  <rect x="346" y="122" width="80" height="10" rx="5"/>
+</g>
+<g fill="#E8EDF4">
+  <rect x="332" y="160" width="110" height="90" rx="6"/>
+  <rect x="458" y="160" width="110" height="90" rx="6"/>
+</g>
+<!-- alvo tocado -->
+<circle cx="450" cy="300" r="42" fill="#9C4310" opacity=".16"/>
+<circle cx="450" cy="300" r="62" fill="none" stroke="#9C4310" stroke-width="3" opacity=".45"/>
+<circle cx="450" cy="300" r="82" fill="none" stroke="#9C4310" stroke-width="2" opacity=".22"/>
+<circle cx="450" cy="300" r="26" fill="#9C4310"/>
+<!-- mao simplificada -->
+<path d="M470 322 q34 6 52 34 l40 62 q10 18 -8 28 q-18 10 -30 -8 l-24 -34 l0 62 q0 20 -22 20 l-44 0 q-22 0 -22 -22 l0 -96 q0 -30 26 -42 z"
+      fill="#F0D6C4" stroke="#131A24" stroke-width="3" stroke-linejoin="round"/>
+<text x="450" y="470" font-family="sans-serif" font-size="22" fill="#131A24" text-anchor="middle">Toque e gestos: o dedo age direto sobre o conteúdo</text>
+
 </svg>

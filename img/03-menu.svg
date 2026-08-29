@@ -1,7 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Imagem provisória">
-  <rect width="900" height="520" fill="#FFFFFF"/>
-  <rect x="8" y="8" width="884" height="504" fill="none" stroke="#5A3AA8" stroke-width="4" stroke-dasharray="14 10"/>
-  <text x="450" y="235" font-family="monospace" font-size="86" fill="#5A3AA8" text-anchor="middle">≡ ▸</text>
-  <text x="450" y="305" font-family="sans-serif" font-size="34" fill="#131A24" text-anchor="middle">Orientada por Menu</text>
-  <text x="450" y="352" font-family="sans-serif" font-size="24" fill="#3F4A59" text-anchor="middle">Substitua este arquivo pela imagem real</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Ilustração da tela de um caixa eletrônico com cinco opções numeradas e uma delas destacada.">
+<rect width="900" height="520" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="520" fill="none" stroke="#C3CDDB" stroke-width="2"/>
+
+<rect x="230" y="40" width="520" height="380" rx="10" fill="#E8EDF4" stroke="#C3CDDB" stroke-width="3"/>
+<rect x="260" y="70" width="460" height="46" rx="5" fill="#131A24"/>
+<text x="490" y="100" font-family="sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle">Escolha uma operação</text>
+
+  <rect x="300" y="150" width="380" height="46" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+  <text x="322" y="180" font-family="monospace" font-size="19" fill="#131A24">1</text>
+  <text x="356" y="180" font-family="sans-serif" font-size="19" fill="#131A24">Consultar saldo</text>
+  <rect x="300" y="206" width="380" height="46" rx="5" fill="#5A3AA8" stroke="#5A3AA8" stroke-width="2"/>
+  <text x="322" y="236" font-family="monospace" font-size="19" fill="#FFFFFF">▸</text>
+  <text x="356" y="236" font-family="sans-serif" font-size="19" fill="#FFFFFF">Sacar dinheiro</text>
+  <rect x="300" y="262" width="380" height="46" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+  <text x="322" y="292" font-family="monospace" font-size="19" fill="#131A24">3</text>
+  <text x="356" y="292" font-family="sans-serif" font-size="19" fill="#131A24">Pagar conta</text>
+  <rect x="300" y="318" width="380" height="46" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+  <text x="322" y="348" font-family="monospace" font-size="19" fill="#131A24">4</text>
+  <text x="356" y="348" font-family="sans-serif" font-size="19" fill="#131A24">Extrato</text>
+  <rect x="300" y="374" width="380" height="46" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+  <text x="322" y="404" font-family="monospace" font-size="19" fill="#131A24">5</text>
+  <text x="356" y="404" font-family="sans-serif" font-size="19" fill="#131A24">Encerrar</text>
+<!-- botoes fisicos laterais -->
+<g fill="#5A6779">
+  <rect x="196" y="160" width="26" height="14" rx="3"/>
+  <rect x="196" y="216" width="26" height="14" rx="3"/>
+  <rect x="196" y="272" width="26" height="14" rx="3"/>
+  <rect x="758" y="160" width="26" height="14" rx="3"/>
+  <rect x="758" y="216" width="26" height="14" rx="3"/>
+  <rect x="758" y="272" width="26" height="14" rx="3"/>
+</g>
+<text x="450" y="470" font-family="sans-serif" font-size="22" fill="#131A24" text-anchor="middle">Seleção de opções: só existe o que o sistema oferece</text>
+
 </svg>

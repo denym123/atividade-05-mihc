@@ -22,29 +22,20 @@ css/style.css       folha de estilo única
 img/                imagens
 ```
 
-## Antes de publicar: trocar as imagens
+## Imagens
 
-Os arquivos em `img/` são provisórios. Substitua:
+Todas as imagens já estão no projeto e nenhuma depende de licença de terceiros:
 
-| Arquivo | O que colocar |
-|---|---|
-| `img/logo-ifrr.svg` | logo oficial do IFRR |
-| `img/autor.svg` | sua foto |
-| `img/01-gui.svg` … `img/07-nui.svg` | imagem representativa de cada tópico |
+- `img/logo-ifrr.webp` — logotipo do IFRR
+- `img/autor.webp` — foto do autor
+- `img/01-gui.svg` a `img/07-nui.svg` — ilustrações vetoriais originais, uma por tópico
 
-Se o arquivo novo tiver outra extensão (`.jpg`, `.webp`), ajuste o `src` na página
-correspondente e mantenha o `alt` já escrito — ele descreve a imagem esperada.
+Os SVGs são desenhados em código, pesam cerca de 4 KB cada e ficam nítidos em
+qualquer resolução. O crédito informado na legenda é "Ilustração original elaborada
+pelo autor com SVG, 2026".
 
-Depois de trocar cada imagem, atualize o crédito na `<figcaption>`:
-
-```html
-<figcaption><b>Figura 01</b> — Interface Gráfica do Usuário (GUI)<br>
-Foto de Fulano de Tal. Fonte: Unsplash, licença livre.</figcaption>
-```
-
-Use imagens de licença livre (Unsplash, Pexels, Wikimedia Commons) e comprima
-para WebP antes de subir — o critério de eficiência de desempenho da ISO/IEC 25010
-avalia o peso das páginas.
+Se quiser trocar alguma por uma fotografia, mantenha o `alt` já escrito, ajuste o
+`src` para a nova extensão e atualize o crédito na `<figcaption>` correspondente.
 
 ## Publicar no GitHub Pages
 

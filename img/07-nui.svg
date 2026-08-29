@@ -1,7 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Imagem provisória">
-  <rect width="900" height="520" fill="#FFFFFF"/>
-  <rect x="8" y="8" width="884" height="504" fill="none" stroke="#6B4C00" stroke-width="4" stroke-dasharray="14 10"/>
-  <text x="450" y="235" font-family="monospace" font-size="86" fill="#6B4C00" text-anchor="middle">“ ”</text>
-  <text x="450" y="305" font-family="sans-serif" font-size="34" fill="#131A24" text-anchor="middle">Linguagem Natural (NUI)</text>
-  <text x="450" y="352" font-family="sans-serif" font-size="24" fill="#3F4A59" text-anchor="middle">Substitua este arquivo pela imagem real</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Ilustração de uma conversa em linguagem natural entre usuário e sistema, com campo de texto livre.">
+<rect width="900" height="520" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="520" fill="none" stroke="#C3CDDB" stroke-width="2"/>
+
+<rect x="150" y="40" width="600" height="380" rx="10" fill="#E8EDF4" stroke="#C3CDDB" stroke-width="3"/>
+<!-- balao do usuario -->
+<rect x="300" y="80" width="410" height="72" rx="16" fill="#6B4C00"/>
+<path d="M700 152 l18 22 l-4 -22 z" fill="#6B4C00"/>
+<text x="326" y="112" font-family="sans-serif" font-size="18" fill="#FFFFFF">Separe os gastos de agosto por categoria</text>
+<text x="326" y="138" font-family="sans-serif" font-size="18" fill="#FFFFFF">e me diga onde eu gastei mais.</text>
+<!-- balao do sistema -->
+<rect x="190" y="180" width="440" height="98" rx="16" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+<path d="M190 278 l-18 22 l4 -22 z" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+<text x="216" y="212" font-family="sans-serif" font-size="18" fill="#131A24">Foram 42 lançamentos. A maior fatia é</text>
+<text x="216" y="238" font-family="sans-serif" font-size="18" fill="#131A24">transporte, com 38% do total do mês.</text>
+<text x="216" y="264" font-family="sans-serif" font-size="18" fill="#5A6779">Quer o detalhamento por semana?</text>
+<!-- campo de entrada livre -->
+<rect x="190" y="316" width="440" height="52" rx="26" fill="#FFFFFF" stroke="#6B4C00" stroke-width="3"/>
+<text x="220" y="349" font-family="sans-serif" font-size="18" fill="#5A6779">Escreva o que você precisa…</text>
+<circle cx="666" cy="342" r="26" fill="#6B4C00"/>
+<path d="M656 342 l20 0 M668 332 l10 10 l-10 10" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="470" font-family="sans-serif" font-size="22" fill="#131A24" text-anchor="middle">Linguagem livre: o sistema precisa deduzir a intenção</text>
+
 </svg>

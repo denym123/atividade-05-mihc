@@ -1,7 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Imagem provisória">
-  <rect width="900" height="520" fill="#FFFFFF"/>
-  <rect x="8" y="8" width="884" height="504" fill="none" stroke="#1E6034" stroke-width="4" stroke-dasharray="14 10"/>
-  <text x="450" y="235" font-family="monospace" font-size="86" fill="#1E6034" text-anchor="middle">▤</text>
-  <text x="450" y="305" font-family="sans-serif" font-size="34" fill="#131A24" text-anchor="middle">Baseada em Formulário</text>
-  <text x="450" y="352" font-family="sans-serif" font-size="24" fill="#3F4A59" text-anchor="middle">Substitua este arquivo pela imagem real</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Ilustração de um formulário de cadastro com campos rotulados, caixa de seleção e botão de envio.">
+<rect width="900" height="520" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="520" fill="none" stroke="#C3CDDB" stroke-width="2"/>
+
+<rect x="220" y="40" width="460" height="380" rx="10" fill="#E8EDF4" stroke="#C3CDDB" stroke-width="3"/>
+<text x="260" y="100" font-family="sans-serif" font-weight="600" font-size="24" fill="#131A24">Cadastro</text>
+
+  <text x="260" y="150" font-family="sans-serif" font-size="17" fill="#131A24">Nome completo</text>
+  <rect x="260" y="160" width="380" height="40" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+  <text x="260" y="218" font-family="sans-serif" font-size="17" fill="#131A24">E-mail</text>
+  <rect x="260" y="228" width="380" height="40" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+  <text x="260" y="286" font-family="sans-serif" font-size="17" fill="#131A24">Município</text>
+  <rect x="260" y="296" width="380" height="40" rx="5" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="2"/>
+<!-- campo com foco visivel -->
+<rect x="256" y="224" width="388" height="48" rx="7" fill="none" stroke="#1E6034" stroke-width="4"/>
+<text x="276" y="253" font-family="sans-serif" font-size="17" fill="#5A6779">nome@exemplo.com</text>
+<!-- seletor -->
+<path d="M612 308 l12 12 l12 -12" fill="none" stroke="#5A6779" stroke-width="3" stroke-linecap="round"/>
+<!-- caixa de selecao -->
+<rect x="260" y="344" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#131A24" stroke-width="2"/>
+<path d="M265 356 l6 7 l13 -14" fill="none" stroke="#1E6034" stroke-width="4" stroke-linecap="round"/>
+<text x="296" y="363" font-family="sans-serif" font-size="16" fill="#131A24">Li e aceito os termos</text>
+<rect x="500" y="340" width="140" height="42" rx="6" fill="#1E6034"/>
+<text x="570" y="367" font-family="sans-serif" font-size="17" fill="#FFFFFF" text-anchor="middle">Enviar cadastro</text>
+<text x="450" y="470" font-family="sans-serif" font-size="22" fill="#131A24" text-anchor="middle">Campos rotulados: cada entrada tem formato e validação</text>
+
 </svg>

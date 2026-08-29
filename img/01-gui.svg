@@ -1,7 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Imagem provisória">
-  <rect width="900" height="520" fill="#FFFFFF"/>
-  <rect x="8" y="8" width="884" height="504" fill="none" stroke="#A11D5B" stroke-width="4" stroke-dasharray="14 10"/>
-  <text x="450" y="235" font-family="monospace" font-size="86" fill="#A11D5B" text-anchor="middle">[□]</text>
-  <text x="450" y="305" font-family="sans-serif" font-size="34" fill="#131A24" text-anchor="middle">Interface Gráfica (GUI)</text>
-  <text x="450" y="352" font-family="sans-serif" font-size="24" fill="#3F4A59" text-anchor="middle">Substitua este arquivo pela imagem real</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Ilustração de uma área de trabalho com janelas sobrepostas, ícones e ponteiro do mouse.">
+<rect width="900" height="520" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="520" fill="none" stroke="#C3CDDB" stroke-width="2"/>
+
+<rect x="40" y="40" width="820" height="380" rx="6" fill="#E8EDF4"/>
+<!-- icones de area de trabalho -->
+<g fill="#5A6779">
+  <rect x="70" y="70" width="44" height="36" rx="4"/>
+  <rect x="70" y="140" width="44" height="36" rx="4"/>
+  <rect x="70" y="210" width="44" height="36" rx="4"/>
+</g>
+<g fill="#5A6779" font-family="sans-serif" font-size="13" text-anchor="middle">
+  <text x="92" y="122">Arquivos</text>
+  <text x="92" y="192">Projetos</text>
+  <text x="92" y="262">Lixeira</text>
+</g>
+<!-- janela de tras -->
+<rect x="190" y="90" width="440" height="270" rx="8" fill="#FFFFFF" stroke="#C3CDDB" stroke-width="3"/>
+<rect x="190" y="90" width="440" height="36" rx="8" fill="#A11D5B"/>
+<rect x="190" y="112" width="440" height="14" fill="#A11D5B"/>
+<g fill="#FFFFFF"><circle cx="214" cy="108" r="6"/><circle cx="236" cy="108" r="6"/><circle cx="258" cy="108" r="6"/></g>
+<g fill="#C3CDDB">
+  <rect x="214" y="152" width="300" height="12" rx="6"/>
+  <rect x="214" y="180" width="380" height="12" rx="6"/>
+  <rect x="214" y="208" width="250" height="12" rx="6"/>
+</g>
+<!-- janela da frente -->
+<rect x="380" y="180" width="440" height="240" rx="8" fill="#FFFFFF" stroke="#131A24" stroke-width="3"/>
+<rect x="380" y="180" width="440" height="36" rx="8" fill="#131A24"/>
+<rect x="380" y="202" width="440" height="14" fill="#131A24"/>
+<g fill="#FFFFFF"><circle cx="404" cy="198" r="6"/><circle cx="426" cy="198" r="6"/><circle cx="448" cy="198" r="6"/></g>
+<g fill="#E8EDF4">
+  <rect x="404" y="244" width="180" height="120" rx="6"/>
+  <rect x="600" y="244" width="192" height="12" rx="6"/>
+  <rect x="600" y="272" width="150" height="12" rx="6"/>
+  <rect x="600" y="300" width="192" height="12" rx="6"/>
+</g>
+<rect x="600" y="330" width="120" height="34" rx="6" fill="#A11D5B"/>
+<text x="660" y="353" font-family="sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">Aplicar</text>
+<!-- barra de tarefas -->
+<rect x="40" y="380" width="820" height="40" fill="#131A24"/>
+<g fill="#FFFFFF" opacity=".85">
+  <rect x="60" y="392" width="26" height="16" rx="3"/>
+  <rect x="98" y="392" width="26" height="16" rx="3"/>
+  <rect x="136" y="392" width="26" height="16" rx="3"/>
+</g>
+<!-- ponteiro -->
+<path d="M556 292 L556 342 L570 330 L580 352 L592 346 L582 324 L600 322 Z" fill="#131A24" stroke="#FFFFFF" stroke-width="3"/>
+<text x="450" y="470" font-family="sans-serif" font-size="22" fill="#131A24" text-anchor="middle">Janelas, ícones e ponteiro: o comando é um objeto visível na tela</text>
+
 </svg>
