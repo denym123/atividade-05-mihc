@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interface de Linha de Comando (CLI) | MIHC — IFRR</title>
+<meta name="description" content="O que é a interface de linha de comando, quando ela é vantajosa e o que a pesquisa mostra sobre sua acessibilidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="t-cli">
+
+<a class="pular" href="#principal">Pular para o conteúdo principal</a>
+
+<header class="topo">
+  <div class="envelope">
+    <div class="identificacao">
+      <img src="img/logo-ifrr.svg" alt="Brasão do Instituto Federal de Educação, Ciência e Tecnologia de Roraima">
+      <p>
+        <strong>Instituto Federal de Roraima — Campus Boa Vista</strong><br>
+        Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas<br>
+        Disciplina: Métodos de Interação Humano-Computador (MIHC) — 4º semestre<br>
+        Professor: Ricardo Jacaúna
+      </p>
+    </div>
+    <nav class="navegacao" aria-label="Navegação entre os tópicos">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="gui.html">GUI</a></li>
+        <li><a href="cli.html" aria-current="page">CLI</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="touch.html">Toque</a></li>
+        <li><a href="vui.html">Voz</a></li>
+        <li><a href="formulario.html">Formulário</a></li>
+        <li><a href="nui.html">Linguagem natural</a></li>
+        <li><a href="referencias.html">Referências</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <div class="envelope">
+
+    <article class="conteudo">
+    <header class="abertura">
+      <span class="glifo" aria-hidden="true">$ _</span>
+      <p class="rotulo">Tópico 02 · Entrada: Comandos digitados</p>
+      <h1>Interface de Linha de Comando (CLI)</h1>
+    </header>
+    <div class="destaque">
+      <p>Na CLI o usuário escreve a ordem em texto. Nada é mostrado antes de ser pedido, e é essa ausência que a torna rápida e ao mesmo tempo difícil.</p>
+    </div>
+    <h2>O que é</h2>
+    <p>A interface de linha de comando recebe instruções digitadas e devolve texto. Cada comando pode receber parâmetros e ser combinado com outros em uma única linha.</p>
+    <p>É a interface preferida em servidores, automação e desenvolvimento, porque um comando pode ser salvo, versionado e repetido milhares de vezes sem intervenção humana.</p>
+    <figure>
+      <img src="img/02-cli.svg" alt="Terminal de texto com prompt de comando e a saída de uma listagem de arquivos em várias linhas." loading="lazy" width="900" height="520">
+      <figcaption><b>Figura 02</b> — Interface de Linha de Comando (CLI)<br>Substituir pela imagem escolhida. Fonte: informar autor, site e licença.</figcaption>
+    </figure>
+    <h2>O que a pesquisa mostra</h2>
+    <p>Sampath, Merrick e Macvean (2021), em estudo com desenvolvedores que usam leitores de tela, mostraram que a CLI tem problemas próprios de acessibilidade: por ser texto sem estrutura, o leitor de tela não distingue o que é resultado, o que é erro e onde termina a saída.</p>
+    <p>As autoras observam que o mesmo texto plano que facilita a automação dificulta a leitura assistiva, e recomendam saídas com estrutura explícita e mensagens de erro previsíveis.</p>
+    <p>Ou seja: a CLI não é automaticamente acessível por ser textual — ela precisa ser projetada para isso.</p>
+    <h2>Vantagens e limitações</h2>
+    <h3>Vantagens</h3>
+    <ul class="pontos">
+      <li class="mais">Muito eficiente para quem já conhece os comandos.</li>
+      <li class="mais">Automatizável: scripts substituem tarefas repetitivas.</li>
+      <li class="mais">Consome pouco recurso e funciona bem em acesso remoto.</li>
+    </ul>
+    <h3>Limitações</h3>
+    <ul class="pontos">
+      <li class="menos">Exige memorizar sintaxe; não há o que explorar visualmente.</li>
+      <li class="menos">Erros de digitação podem ter efeito imediato e destrutivo.</li>
+      <li class="menos">Saída sem estrutura prejudica quem usa leitor de tela.</li>
+    </ul>
+    <h2>Referências deste tópico</h2>
+    <ul class="referencias">
+      <li>SAMPATH, H.; MERRICK, A.; MACVEAN, A. Accessibility of Command Line Interfaces. In: CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS, 2021, Yokohama. <i>Proceedings</i>. New York: ACM, 2021. p. 1-10.</li>
+    </ul>
+    </article>
+
+    <nav class="passos" aria-label="Navegação entre tópicos">
+      <a href="gui.html">&larr; Anterior: 01. Interface Gráfica</a>
+      <a href="menu.html">Próximo: 03. Orientada por Menu &rarr;</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="envelope">
+    <p>Denym Andrade Queiroz · MIHC · IFRR — Campus Boa Vista · 2026</p>
+    <p><a href="referencias.html">Ver todas as referências consultadas</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interface de Toque (Touch UI) | MIHC — IFRR</title>
+<meta name="description" content="O que é a interface de toque, como os gestos funcionam e o que a pesquisa recente mostra sobre alvos, idade e fadiga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="t-touch">
+
+<a class="pular" href="#principal">Pular para o conteúdo principal</a>
+
+<header class="topo">
+  <div class="envelope">
+    <div class="identificacao">
+      <img src="img/logo-ifrr.svg" alt="Brasão do Instituto Federal de Educação, Ciência e Tecnologia de Roraima">
+      <p>
+        <strong>Instituto Federal de Roraima — Campus Boa Vista</strong><br>
+        Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas<br>
+        Disciplina: Métodos de Interação Humano-Computador (MIHC) — 4º semestre<br>
+        Professor: Ricardo Jacaúna
+      </p>
+    </div>
+    <nav class="navegacao" aria-label="Navegação entre os tópicos">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="gui.html">GUI</a></li>
+        <li><a href="cli.html">CLI</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="touch.html" aria-current="page">Toque</a></li>
+        <li><a href="vui.html">Voz</a></li>
+        <li><a href="formulario.html">Formulário</a></li>
+        <li><a href="nui.html">Linguagem natural</a></li>
+        <li><a href="referencias.html">Referências</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <div class="envelope">
+
+    <article class="conteudo">
+    <header class="abertura">
+      <span class="glifo" aria-hidden="true">(◉)</span>
+      <p class="rotulo">Tópico 04 · Entrada: Toque e gestos</p>
+      <h1>Interface de Toque (Touch UI)</h1>
+    </header>
+    <div class="destaque">
+      <p>Sem mouse e sem teclado: o dedo age direto sobre o conteúdo. A distância entre a intenção e o objeto manipulado chega a zero.</p>
+    </div>
+    <h2>O que é</h2>
+    <p>Na interface de toque, a superfície de exibição é também a de entrada. Toques, arrastes e pinças operam diretamente sobre o elemento mostrado.</p>
+    <p>Essa proximidade torna o aprendizado quase imediato, mas impõe um limite físico: o dedo é impreciso e cobre justamente aquilo que está tocando.</p>
+    <figure>
+      <img src="img/04-touch.svg" alt="Mão tocando a tela de um tablet, com o dedo indicador sobre um botão da interface." loading="lazy" width="900" height="520">
+      <figcaption><b>Figura 04</b> — Interface de Toque (Touch UI)<br>Substituir pela imagem escolhida. Fonte: informar autor, site e licença.</figcaption>
+    </figure>
+    <h2>O que a pesquisa mostra</h2>
+    <p>Yu e colaboradores (2022) mediram o efeito do desenho dos botões de toque em usuários jovens e idosos e encontraram diferenças claras de desempenho conforme tamanho e espaçamento dos alvos.</p>
+    <p>Tao e colaboradores (2021) mostraram que postura, distância e tamanho do alvo afetam desempenho, usabilidade percebida e carga de trabalho na interação com grandes telas.</p>
+    <p>Gavgiotaki e colaboradores (2023) revisaram a interação por gestos em realidade aumentada e concluíram que o contexto de uso deve definir quais gestos adotar, e não o inverso.</p>
+    <h2>Vantagens e limitações</h2>
+    <h3>Vantagens</h3>
+    <ul class="pontos">
+      <li class="mais">Manipulação direta: o gesto imita a ação do mundo físico.</li>
+      <li class="mais">Dispensa periférico externo; funciona em pé, em movimento.</li>
+      <li class="mais">Aprendizado rápido, inclusive para quem nunca usou computador.</li>
+    </ul>
+    <h3>Limitações</h3>
+    <ul class="pontos">
+      <li class="menos">Alvos pequenos causam erro, sobretudo para idosos e para quem tem tremor.</li>
+      <li class="menos">O dedo oculta o conteúdo tocado e não há estado de foco antes do clique.</li>
+      <li class="menos">Gestos complexos são invisíveis: não há como descobri-los na tela.</li>
+    </ul>
+    <h2>Referências deste tópico</h2>
+    <ul class="referencias">
+      <li>YU, N.; OUYANG, Z.; WANG, H.; TAO, D.; JING, L. The Effects of Smart Home Interface Touch Button Design Features on Performance among Young and Senior Users. <i>International Journal of Environmental Research and Public Health</i>, v. 19, n. 4, artigo 2391, 2022.</li>
+      <li>TAO, D.; DIAO, X.; WANG, T.; GUO, J.; QU, X. Freehand interaction with large displays: effects of body posture, interaction distance and target size on task performance, perceived usability and workload. <i>Applied Ergonomics</i>, v. 93, artigo 103370, 2021.</li>
+      <li>GAVGIOTAKI, D.; NTOA, S.; MARGETIS, G.; APOSTOLAKIS, K. C.; STEPHANIDIS, C. Gesture-based Interaction for AR Systems: a Short Review. In: PERVASIVE TECHNOLOGIES RELATED TO ASSISTIVE ENVIRONMENTS, 16., 2023, Corfu. <i>Proceedings</i>. New York: ACM, 2023.</li>
+    </ul>
+    </article>
+
+    <nav class="passos" aria-label="Navegação entre tópicos">
+      <a href="menu.html">&larr; Anterior: 03. Orientada por Menu</a>
+      <a href="vui.html">Próximo: 05. Interface de Voz &rarr;</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="envelope">
+    <p>Denym Andrade Queiroz · MIHC · IFRR — Campus Boa Vista · 2026</p>
+    <p><a href="referencias.html">Ver todas as referências consultadas</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

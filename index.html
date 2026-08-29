@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tipos de Interfaces de Usuário | MIHC — IFRR</title>
+<meta name="description" content="Site acadêmico sobre os sete tipos de interfaces de usuário: GUI, CLI, menu, toque, voz, formulário e linguagem natural.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="pular" href="#principal">Pular para o conteúdo principal</a>
+
+<header class="topo">
+  <div class="envelope">
+    <div class="identificacao">
+      <img src="img/logo-ifrr.svg" alt="Brasão do Instituto Federal de Educação, Ciência e Tecnologia de Roraima">
+      <p>
+        <strong>Instituto Federal de Roraima — Campus Boa Vista</strong><br>
+        Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas<br>
+        Disciplina: Métodos de Interação Humano-Computador (MIHC) — 4º semestre<br>
+        Professor: Ricardo Jacaúna
+      </p>
+    </div>
+    <nav class="navegacao" aria-label="Navegação entre os tópicos">
+      <ul>
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="gui.html">GUI</a></li>
+        <li><a href="cli.html">CLI</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="touch.html">Toque</a></li>
+        <li><a href="vui.html">Voz</a></li>
+        <li><a href="formulario.html">Formulário</a></li>
+        <li><a href="nui.html">Linguagem natural</a></li>
+        <li><a href="referencias.html">Referências</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <div class="envelope">
+
+    <section class="capa" aria-labelledby="titulo">
+      <p class="rotulo">Atividade avaliativa · MIHC</p>
+      <h1 id="titulo">Sete modos de dizer a um computador o que fazer</h1>
+      <p class="chamada">
+        Cada tipo de interface resolve o mesmo problema de um jeito diferente: transformar
+        a intenção de uma pessoa em um comando que a máquina entenda.
+      </p>
+      <p class="chamada">
+        As sete páginas a seguir descrevem cada modelo de interação e o que a pesquisa
+        científica recente mostrou sobre seu uso, sua usabilidade e sua acessibilidade.
+      </p>
+
+      <figure class="equipe">
+        <img src="img/autor.svg" alt="Fotografia de Denym Andrade Queiroz, autor do trabalho, em plano de rosto e ombros.">
+        <figcaption>
+          <b>Denym Andrade Queiroz</b> — autor da pesquisa, do desenvolvimento e da
+          publicação deste site.<br>
+          Foto: acervo pessoal.
+        </figcaption>
+      </figure>
+    </section>
+
+    <h2 class="oculto-visual">Tópicos pesquisados</h2>
+
+    <ul class="grade">
+
+      <li class="cartao t-gui">
+        <span class="glifo" aria-hidden="true">[□]</span>
+        <h2><a href="gui.html">01. Interface Gráfica (GUI)</a></h2>
+        <p>Janelas, ícones e ponteiro: a interação acontece pela manipulação direta de objetos visíveis na tela.</p>
+        <p class="entrada">Entrada: apontar e clicar</p>
+      </li>
+
+      <li class="cartao t-cli">
+        <span class="glifo" aria-hidden="true">$ _</span>
+        <h2><a href="cli.html">02. Linha de Comando (CLI)</a></h2>
+        <p>O usuário digita comandos em texto. Exige memorização, mas permite automatizar e compor tarefas.</p>
+        <p class="entrada">Entrada: comandos digitados</p>
+      </li>
+
+      <li class="cartao t-menu">
+        <span class="glifo" aria-hidden="true">≡ ▸</span>
+        <h2><a href="menu.html">03. Orientada por Menu</a></h2>
+        <p>O sistema apresenta opções válidas e o usuário escolhe. Reconhecer é mais fácil do que lembrar.</p>
+        <p class="entrada">Entrada: seleção de opções</p>
+      </li>
+
+      <li class="cartao t-touch">
+        <span class="glifo" aria-hidden="true">(◉)</span>
+        <h2><a href="touch.html">04. Interface de Toque</a></h2>
+        <p>O dedo é o ponteiro. Toques e gestos atuam direto sobre o conteúdo, sem dispositivo intermediário.</p>
+        <p class="entrada">Entrada: toque e gestos</p>
+      </li>
+
+      <li class="cartao t-vui">
+        <span class="glifo" aria-hidden="true">)))</span>
+        <h2><a href="vui.html">05. Interface de Voz (VUI)</a></h2>
+        <p>A conversa falada substitui a tela. Libera as mãos e os olhos, mas não deixa rastro visível das opções.</p>
+        <p class="entrada">Entrada: fala</p>
+      </li>
+
+      <li class="cartao t-form">
+        <span class="glifo" aria-hidden="true">▤</span>
+        <h2><a href="formulario.html">06. Baseada em Formulário</a></h2>
+        <p>Campos rotulados coletam dados estruturados. É a porta de entrada de quase todo sistema web.</p>
+        <p class="entrada">Entrada: preenchimento de campos</p>
+      </li>
+
+      <li class="cartao t-nui">
+        <span class="glifo" aria-hidden="true">&ldquo; &rdquo;</span>
+        <h2><a href="nui.html">07. Linguagem Natural (NUI)</a></h2>
+        <p>O usuário descreve o que quer com as próprias palavras e o sistema interpreta a intenção.</p>
+        <p class="entrada">Entrada: linguagem livre</p>
+      </li>
+
+    </ul>
+
+    <section class="destaque" aria-labelledby="como-foi-feito">
+      <h2 id="como-foi-feito" style="margin-top:0">Como este site foi construído</h2>
+      <p>
+        HTML5 semântico, sem frameworks e sem JavaScript. Texto com 24px de base,
+        contraste mínimo de 4,5:1 e navegação completa por teclado.
+      </p>
+      <p>
+        Cada tipo de interface tem cor e símbolo próprios, mas nenhuma informação depende
+        apenas da cor: o nome e o modo de entrada estão sempre escritos.
+      </p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="envelope">
+    <p>Denym Andrade Queiroz · MIHC · IFRR — Campus Boa Vista · 2026</p>
+    <p><a href="referencias.html">Ver todas as referências consultadas</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

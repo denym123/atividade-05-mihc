@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interface de Voz do Usuário (VUI) | MIHC — IFRR</title>
+<meta name="description" content="O que é a interface de voz, quando ela é vantajosa e o que a pesquisa recente mostra sobre usabilidade, confiança e adoção.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="t-vui">
+
+<a class="pular" href="#principal">Pular para o conteúdo principal</a>
+
+<header class="topo">
+  <div class="envelope">
+    <div class="identificacao">
+      <img src="img/logo-ifrr.svg" alt="Brasão do Instituto Federal de Educação, Ciência e Tecnologia de Roraima">
+      <p>
+        <strong>Instituto Federal de Roraima — Campus Boa Vista</strong><br>
+        Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas<br>
+        Disciplina: Métodos de Interação Humano-Computador (MIHC) — 4º semestre<br>
+        Professor: Ricardo Jacaúna
+      </p>
+    </div>
+    <nav class="navegacao" aria-label="Navegação entre os tópicos">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="gui.html">GUI</a></li>
+        <li><a href="cli.html">CLI</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="touch.html">Toque</a></li>
+        <li><a href="vui.html" aria-current="page">Voz</a></li>
+        <li><a href="formulario.html">Formulário</a></li>
+        <li><a href="nui.html">Linguagem natural</a></li>
+        <li><a href="referencias.html">Referências</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <div class="envelope">
+
+    <article class="conteudo">
+    <header class="abertura">
+      <span class="glifo" aria-hidden="true">)))</span>
+      <p class="rotulo">Tópico 05 · Entrada: Fala</p>
+      <h1>Interface de Voz do Usuário (VUI)</h1>
+    </header>
+    <div class="destaque">
+      <p>A VUI troca a tela pela conversa. Isso libera mãos e olhos, mas apaga a lista de opções: nada fica visível esperando ser escolhido.</p>
+    </div>
+    <h2>O que é</h2>
+    <p>A interface de voz recebe fala, converte em texto, interpreta a intenção e responde por áudio. Assistentes pessoais e centrais de atendimento usam esse modelo.</p>
+    <p>Ela é decisiva em situações de mãos ocupadas e para pessoas com deficiência visual ou motora, mas exige que o usuário adivinhe o que o sistema aceita.</p>
+    <figure>
+      <img src="img/05-vui.svg" alt="Alto-falante inteligente sobre uma mesa, com anel luminoso aceso indicando que está ouvindo um comando de voz." loading="lazy" width="900" height="520">
+      <figcaption><b>Figura 05</b> — Interface de Voz do Usuário (VUI)<br>Substituir pela imagem escolhida. Fonte: informar autor, site e licença.</figcaption>
+    </figure>
+    <h2>O que a pesquisa mostra</h2>
+    <p>Deshmukh e Chalmeta (2024), em revisão sistemática, organizaram a literatura de experiência do usuário em VUIs e apontaram que os instrumentos clássicos de usabilidade precisam de adaptação, já que foram criados para interfaces com retorno visual.</p>
+    <p>Song, Yang e Cheng (2022) estudaram a adoção de assistentes de voz em casas inteligentes por idosos e identificaram a confiança como fator determinante, acima da facilidade de uso percebida.</p>
+    <p>Alrumayh e Tan (2022) propuseram o VORI, um método para testar automaticamente se a VUI entende as várias formas naturais de expressar a mesma intenção.</p>
+    <h2>Vantagens e limitações</h2>
+    <h3>Vantagens</h3>
+    <ul class="pontos">
+      <li class="mais">Uso sem mãos e sem olhos, útil ao dirigir, cozinhar ou trabalhar.</li>
+      <li class="mais">Acessível a pessoas com deficiência visual ou mobilidade reduzida.</li>
+      <li class="mais">A fala é mais rápida do que a digitação para pedidos curtos.</li>
+    </ul>
+    <h3>Limitações</h3>
+    <ul class="pontos">
+      <li class="menos">Não há opções visíveis: o usuário precisa descobrir o que pode pedir.</li>
+      <li class="menos">Ruído, sotaque e velocidade de fala derrubam o reconhecimento.</li>
+      <li class="menos">Privacidade e confiança limitam a adoção, sobretudo entre idosos.</li>
+    </ul>
+    <h2>Referências deste tópico</h2>
+    <ul class="referencias">
+      <li>DESHMUKH, A. M.; CHALMETA, R. User Experience and Usability of Voice User Interfaces: a Systematic Literature Review. <i>Information</i>, v. 15, n. 9, artigo 579, 2024.</li>
+      <li>SONG, Y.; YANG, Y.; CHENG, P. The Investigation of Adoption of Voice-User Interface (VUI) in Smart Home Systems among Chinese Older Adults. <i>Sensors</i>, v. 22, n. 4, artigo 1614, 2022.</li>
+      <li>ALRUMAYH, A. S.; TAN, C. C. VORI: a framework for testing voice user interface interactability. <i>High-Confidence Computing</i>, v. 2, n. 2, artigo 100069, 2022.</li>
+    </ul>
+    </article>
+
+    <nav class="passos" aria-label="Navegação entre tópicos">
+      <a href="touch.html">&larr; Anterior: 04. Interface de Toque</a>
+      <a href="formulario.html">Próximo: 06. Baseada em Formulário &rarr;</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="envelope">
+    <p>Denym Andrade Queiroz · MIHC · IFRR — Campus Boa Vista · 2026</p>
+    <p><a href="referencias.html">Ver todas as referências consultadas</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

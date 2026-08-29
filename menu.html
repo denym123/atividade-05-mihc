@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interface Orientada por Menu | MIHC — IFRR</title>
+<meta name="description" content="O que é a interface orientada por menu, onde ela é usada e o que a pesquisa mostra ao compará-la com interfaces conversacionais.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="t-menu">
+
+<a class="pular" href="#principal">Pular para o conteúdo principal</a>
+
+<header class="topo">
+  <div class="envelope">
+    <div class="identificacao">
+      <img src="img/logo-ifrr.svg" alt="Brasão do Instituto Federal de Educação, Ciência e Tecnologia de Roraima">
+      <p>
+        <strong>Instituto Federal de Roraima — Campus Boa Vista</strong><br>
+        Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas<br>
+        Disciplina: Métodos de Interação Humano-Computador (MIHC) — 4º semestre<br>
+        Professor: Ricardo Jacaúna
+      </p>
+    </div>
+    <nav class="navegacao" aria-label="Navegação entre os tópicos">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="gui.html">GUI</a></li>
+        <li><a href="cli.html">CLI</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="touch.html">Toque</a></li>
+        <li><a href="vui.html">Voz</a></li>
+        <li><a href="formulario.html">Formulário</a></li>
+        <li><a href="nui.html">Linguagem natural</a></li>
+        <li><a href="referencias.html">Referências</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <div class="envelope">
+
+    <article class="conteudo">
+    <header class="abertura">
+      <span class="glifo" aria-hidden="true">≡ ▸</span>
+      <p class="rotulo">Tópico 03 · Entrada: Seleção de opções</p>
+      <h1>Interface Orientada por Menu</h1>
+    </header>
+    <div class="destaque">
+      <p>O sistema mostra apenas o que é possível fazer. O usuário não formula nada: ele escolhe dentro de um conjunto fechado de opções válidas.</p>
+    </div>
+    <h2>O que é</h2>
+    <p>A interface orientada por menu apresenta as funções organizadas em listas hierárquicas. Caixas eletrônicos, atendimentos telefônicos e TVs usam esse modelo.</p>
+    <p>Como toda escolha possível já está visível, o espaço de erro é pequeno: o usuário não consegue pedir algo que o sistema não faça.</p>
+    <figure>
+      <img src="img/03-menu.svg" alt="Tela de um caixa eletrônico exibindo uma lista numerada de opções de serviço para o usuário escolher." loading="lazy" width="900" height="520">
+      <figcaption><b>Figura 03</b> — Interface Orientada por Menu<br>Substituir pela imagem escolhida. Fonte: informar autor, site e licença.</figcaption>
+    </figure>
+    <h2>O que a pesquisa mostra</h2>
+    <p>Nguyen, Sidorova e Torres (2022) compararam empiricamente chatbots e interfaces de menu e encontraram carga cognitiva menor e maior sensação de autonomia no menu — mesmo com o chatbot sendo tecnicamente mais flexível.</p>
+    <p>Wang, Hu e Chen (2021) testaram menus fixos e menus presos à mão em ambientes de realidade virtual, mostrando que o desempenho depende de onde o menu é ancorado, não apenas do seu conteúdo.</p>
+    <p>Os dois estudos apontam a mesma força: menus tornam o sistema previsível, e previsibilidade reduz esforço mental.</p>
+    <h2>Vantagens e limitações</h2>
+    <h3>Vantagens</h3>
+    <ul class="pontos">
+      <li class="mais">Não exige conhecimento prévio nem treinamento.</li>
+      <li class="mais">Reduz erros ao limitar as opções às ações válidas.</li>
+      <li class="mais">Estrutura hierárquica é fácil de percorrer por teclado.</li>
+    </ul>
+    <h3>Limitações</h3>
+    <ul class="pontos">
+      <li class="menos">Fica lento quando a hierarquia é profunda.</li>
+      <li class="menos">Pouco flexível: o que não está no menu não pode ser pedido.</li>
+      <li class="menos">Usuários experientes sentem-se limitados pela sequência fixa.</li>
+    </ul>
+    <h2>Referências deste tópico</h2>
+    <ul class="referencias">
+      <li>NGUYEN, Q. N.; SIDOROVA, A.; TORRES, R. User interactions with chatbot interfaces vs. Menu-based interfaces: an empirical study. <i>Computers in Human Behavior</i>, v. 128, artigo 107093, 2022.</li>
+      <li>WANG, Y.; HU, Y.; CHEN, Y. An experimental investigation of menu selection for immersive virtual environments: fixed versus handheld menus. <i>Virtual Reality</i>, v. 25, p. 409-419, 2021.</li>
+    </ul>
+    </article>
+
+    <nav class="passos" aria-label="Navegação entre tópicos">
+      <a href="cli.html">&larr; Anterior: 02. Linha de Comando</a>
+      <a href="touch.html">Próximo: 04. Interface de Toque &rarr;</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="envelope">
+    <p>Denym Andrade Queiroz · MIHC · IFRR — Campus Boa Vista · 2026</p>
+    <p><a href="referencias.html">Ver todas as referências consultadas</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
